@@ -1,0 +1,7 @@
+{
+  "name": "HealthAst AI",
+  "description": "A smart, AI-powered health companion app for symptom checking, vitals tracking, and wellness coaching.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
